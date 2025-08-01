@@ -1,0 +1,16 @@
+Company,Role,Status,Job Type,Date Applied,Resume Match %,Interview Score
+Amazon,DevOps Engineer,Applied,Remote,2025-07-10,76,85
+Google,Data Analyst,Interviewing,On-site,2025-07-05,68,88
+Meta,Full Stack Dev,Offered,Remote,2025-07-01,82,92
+Microsoft,Cloud Engineer,Rejected,Hybrid,2025-07-02,71,80
+Netflix,ML Engineer,Interviewing,Remote,2025-07-07,74,90
+Apple,Data Scientist,Applied,On-site,2025-07-06,67,75
+IBM,DevOps Engineer,Offered,Hybrid,2025-07-04,80,95
+Salesforce,BI Developer,Rejected,Remote,2025-07-03,69,77
+Oracle,Java Developer,Applied,Remote,2025-07-08,66,70
+Adobe,Data Analyst,Interviewing,On-site,2025-07-09,72,85
+Cisco,Cloud Architect,Applied,Remote,2025-07-11,75,86
+Intel,Platform Engineer,Interviewing,Hybrid,2025-07-12,78,84
+Spotify,Frontend Engineer,Offered,Remote,2025-07-13,83,91
+Twitter,Backend Developer,Rejected,On-site,2025-07-14,65,67
+Zoom,Data Engineer,Applied,Remote,2025-07-15,79,89
